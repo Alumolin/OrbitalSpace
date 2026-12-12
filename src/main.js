@@ -5,7 +5,7 @@ import { dictionary } from './i18n.js';
 import { lessons } from './lessons.js';
 import { eclipseState, lunarNodeDays, lunarPhase, orbitAt } from './physics.js';
 import { Universe } from './universe.js';
-import { connectTelegram, toggleFullscreen } from './telegram.js';
+import { connectTelegram, toggleFullscreen, sharePlanetarium } from './telegram.js';
 
 const $ = id=>document.getElementById(id);
 const query=new URLSearchParams(location.search);
@@ -343,6 +343,7 @@ $('language').onclick=()=>{
   renderScene(false);
   showLesson();
 };
+$('share').onclick=()=>sharePlanetarium(copy('shareText'));
 $('lesson').onchange=e=>{lessonIndex=Number(e.target.value);showLesson();};
 $('lessonDemo').onclick=showDemo;
 $('focus').onclick=()=>universe?.seek(selected);

@@ -124,7 +124,7 @@ dialog ul{padding-left:19px}
   .system-picker{gap:0;min-width:0;flex:1;max-width:260px}
   .system-picker span{display:none}
   .system-picker select{font-size:11px;min-width:0;width:100%;padding-left:6px}
-  .language{width:35px;min-width:35px}
+  .language,.share-button{width:35px;min-width:35px}
   .workspace{grid-template-columns:1fr}
   .viewport{height:58svh;min-height:338px;max-height:660px}
   .scene-heading{top:14px;left:13px;right:50px}

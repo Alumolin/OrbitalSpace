@@ -90,13 +90,14 @@ test('Telegram launch calls the SDK and suspends model time while inactive',asyn
     loaded=true;
     return route.fulfill({contentType:'application/javascript',body:`
       const events = {};
-      window.sdkState = { ready:0, expand:0, fullscreen:0, events };
+      window.sdkState = { ready:0, expand:0, fullscreen:0, shared:null, events };
       window.Telegram = { WebApp: {
         isActive:true, isVersionAtLeast:()=>true,
         ready:()=>window.sdkState.ready++, expand:()=>window.sdkState.expand++,
         safeAreaInset:{top:19}, contentSafeAreaInset:{top:8},
         disableVerticalSwipes:()=>{}, onEvent:(key,fn)=>events[key]=fn,
         requestFullscreen:()=>window.sdkState.fullscreen++,
+        openTelegramLink:url=>{window.sdkState.shared=url;},
       }};
     `});
   });
@@ -107,10 +108,27 @@ test('Telegram launch calls the SDK and suspends model time while inactive',asyn
   expect(await page.evaluate(()=>document.documentElement.style.getPropertyValue('--tg-top'))).toBe('27px');
   await page.locator('#full').click();
   expect(await page.evaluate(()=>window.sdkState.fullscreen)).toBe(1);
+  await expect(page.locator('#share')).toHaveAccessibleName('Поделиться планетарием');
+  await page.locator('#share').click();
+  const shared=new URL(await page.evaluate(()=>window.sdkState.shared));
+  expect(shared.origin+shared.pathname).toBe('https://t.me/share/url');
+  expect(shared.searchParams.get('url')).toBe('https://t.me/OrbitalSpace_bot?startapp');
+  expect(shared.searchParams.get('text')).toContain('планетарий');
   await page.evaluate(()=>window.sdkState.events.deactivated());
   const frozen=await page.locator('#clock').textContent();
   await page.waitForTimeout(350);
   expect(await page.locator('#clock').textContent()).toBe(frozen);
   await page.evaluate(()=>window.sdkState.events.activated());
   await expect.poll(()=>page.locator('#clock').textContent()).not.toBe(frozen);
+});
+
+test('share button uses a localized Telegram sharing link in a regular browser',async({page})=>{
+  await page.addInitScript(()=>{window.open=(url)=>{window.sharedUrl=url;};});
+  await page.goto('/?lang=en');
+  await expect(page.locator('#share')).toHaveAccessibleName('Share planetarium');
+  await page.locator('#share').click();
+  const url=new URL(await page.evaluate(()=>window.sharedUrl));
+  expect(url.origin+url.pathname).toBe('https://t.me/share/url');
+  expect(url.searchParams.get('url')).toBe('https://t.me/OrbitalSpace_bot?startapp');
+  expect(url.searchParams.get('text')).toContain('free interactive 3D planetarium');
 });

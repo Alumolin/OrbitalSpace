@@ -4,6 +4,10 @@
 
 Интерактивный 3D-планетарий на Three.js и WebGL 2. В приложении 11 сцен, карточки объектов и 10 уроков с вопросами. Интерфейс доступен на русском и английском.
 
+**[🪐 Открыть в Telegram](https://t.me/OrbitalSpace_bot?startapp)** · [Открыть в браузере](https://alumolin.github.io/OrbitalSpace/)
+
+Кнопка «Поделиться планетарием» в верхней панели позволяет отправить ссылку на Mini App в чат Telegram.
+
 ![Солнечная система в браузере](docs/media/solar.png)
 
 [Анимация орбит](docs/media/orbits.gif) · [Анимация чёрной дыры](docs/media/black-hole.gif) · [Мобильный экран](docs/media/mobile.png)

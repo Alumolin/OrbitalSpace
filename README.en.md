@@ -4,6 +4,10 @@
 
 Orbital Space is an interactive 3D planetarium for exploring orbital motion, moons, exoplanets and compact objects. It provides 11 scenes, object cards and 10 lessons with quizzes in Russian and English. It uses Three.js and WebGL 2.
 
+**[🪐 Open in Telegram](https://t.me/OrbitalSpace_bot?startapp)** · [Open in browser](https://alumolin.github.io/OrbitalSpace/)
+
+Use the Share planetarium button in the header to send the Mini App link to a Telegram chat.
+
 ![Solar System view](docs/media/solar.png)
 
 [Orbit animation](docs/media/orbits.gif) · [Black hole animation](docs/media/black-hole.gif) · [Mobile view](docs/media/mobile.png)

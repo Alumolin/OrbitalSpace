@@ -41,3 +41,19 @@ export async function toggleFullscreen() {
   else if(document.querySelector('.app').requestFullscreen) await document.querySelector('.app').requestFullscreen();
   else throw new Error('Fullscreen API unavailable');
 }
+
+export const MINI_APP_URL='https://t.me/OrbitalSpace_bot?startapp';
+
+export function telegramShareUrl(text) {
+  const params=new URLSearchParams({url:MINI_APP_URL,text});
+  return 'https://t.me/share/url?'+params.toString();
+}
+
+export function sharePlanetarium(text) {
+  const url=telegramShareUrl(text);
+  const app=window.Telegram?.WebApp;
+  if (typeof app?.openTelegramLink==='function') {
+    try { app.openTelegramLink(url); return; } catch { /* older client: use browser fallback */ }
+  }
+  window.open(url,'_blank','noopener,noreferrer');
+}

@@ -1,6 +1,6 @@
 export const dictionary = {
   ru: {
-    brand:'Интерактивный планетарий',system:'Система',objects:'Объекты',lessons:'Уроки',settings:'Настройки',
+    brand:'Интерактивный планетарий',share:'Поделиться планетарием',shareText:'🪐 Orbital Space — бесплатный интерактивный 3D-планетарий. Исследуй космос, планеты и их орбиты!',system:'Система',objects:'Объекты',lessons:'Уроки',settings:'Настройки',
     pause:'Пауза',resume:'Продолжить',reverse:'Обратный ход',reset:'Сбросить',top:'Вид сверху',full:'Полный экран',zoomIn:'Приблизить камеру',zoomOut:'Отдалить камеру',
     speed:'Скорость времени',elapsed:'Модельное время',day:'сут.',hours:'ч',seconds:'с',
     scale:'Масштаб',study:'Учебный',real:'Реальный',studyBadge:'Учебный масштаб',realBadge:'Реальный масштаб',
@@ -23,7 +23,7 @@ export const dictionary = {
     audio:'',fullscreenUnavailable:'Полноэкранный режим недоступен в этом браузере.',
   },
   en: {
-    brand:'Interactive planetarium',system:'System',objects:'Objects',lessons:'Lessons',settings:'Settings',
+    brand:'Interactive planetarium',share:'Share planetarium',shareText:'🪐 Orbital Space — a free interactive 3D planetarium. Explore space, planets and their orbits!',system:'System',objects:'Objects',lessons:'Lessons',settings:'Settings',
     pause:'Pause',resume:'Resume',reverse:'Reverse time',reset:'Reset',top:'Top view',full:'Full screen',zoomIn:'Zoom in',zoomOut:'Zoom out',
     speed:'Time speed',elapsed:'Model time',day:'d',hours:'h',seconds:'s',
     scale:'Scale',study:'Educational',real:'True scale',studyBadge:'Educational scale',realBadge:'True scale',
