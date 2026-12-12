@@ -8,6 +8,15 @@ Orbital Space is an interactive 3D planetarium for exploring orbital motion, moo
 
 Use the Share planetarium button in the header to send the Mini App link to a Telegram chat.
 
+## Why Orbital Space?
+
+- Completely free, non-commercial educational project.
+- No ads or paid subscriptions.
+- No installation required: runs in a browser or directly in Telegram as a Mini App.
+- Source code is publicly available on GitHub.
+- Russian and English interface.
+- Interactive astronomy education: 3D scenes, time controls, orbits, object cards and lessons with quizzes.
+
 ![Solar System view](docs/media/solar.png)
 
 [Orbit animation](docs/media/orbits.gif) · [Black hole animation](docs/media/black-hole.gif) · [Mobile view](docs/media/mobile.png)
