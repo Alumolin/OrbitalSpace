@@ -1,5 +1,11 @@
 # Источники и лицензии / Sources and licences
 
+## Лицензия проекта / Project license
+
+Собственный программный код и оригинальная документация Orbital Space — [MIT](../LICENSE), Copyright (c) 2026 Alumolin. Лицензия MIT не распространяется на сторонние материалы: библиотеки, текстуры, изображения и другие ресурсы сохраняют собственные условия использования и требования к указанию авторства. Архивный исходный прототип, для которого лицензия не установлена, также исключён из предоставления лицензии MIT. При распространении сборок необходимо соблюдать условия всех включённых сторонних компонентов.
+
+Original Orbital Space software and documentation are licensed under the [MIT License](../LICENSE), Copyright (c) 2026 Alumolin. Third-party libraries, textures, images and other assets retain their respective terms and attribution requirements. The archived original prototype, whose license is unspecified, is excluded from the MIT grant. Redistributed builds must comply with the terms of all included third-party components.
+
 ## Научные данные / Scientific sources
 
 | Набор | Источник |

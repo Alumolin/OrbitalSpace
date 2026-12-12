@@ -8,6 +8,8 @@ Orbital Space is an interactive 3D planetarium for exploring orbital motion, moo
 
 Use the Share planetarium button in the header to send the Mini App link to a Telegram chat.
 
+**License:** original Orbital Space software is licensed under the [MIT License](LICENSE). Third-party libraries, textures, images and the archived original prototype are not relicensed; see [sources and licensing terms](docs/SOURCES.md).
+
 ## Why Orbital Space?
 
 - Completely free, non-commercial educational project.
